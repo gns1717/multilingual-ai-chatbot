@@ -1,0 +1,14 @@
+# Environment / secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment folders
+venv/
+.envrc/
+
+# IDE files
+.vscode/
+.idea/
